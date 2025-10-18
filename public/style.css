@@ -1,0 +1,189 @@
+/* === Reset básico === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* === Layout general === */
+body {
+  display: flex;
+  height: 100vh;
+  background: #f9fafb;
+  color: #333;
+}
+
+/* === Sidebar === */
+.sidebar {
+  width: 220px;
+  background: #4f46e5;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px 10px;
+  border-radius: 0 12px 12px 0;
+  box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+}
+
+.sidebar h1 {
+  font-size: 1.3rem;
+  margin-bottom: 40px;
+}
+
+.menu-btn {
+  width: 100%;
+  background: #635bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px;
+  margin: 8px 0;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.menu-btn:hover {
+  background: #7c74ff;
+}
+
+.menu-btn.salir {
+  background: #ef4444;
+}
+
+.menu-btn.salir:hover {
+  background: #dc2626;
+}
+
+/* === Main content === */
+.main-content {
+  flex: 1;
+  padding: 40px;
+  overflow-y: auto;
+  text-align: center;
+}
+
+.main-content h2 {
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+  color: #111827;
+}
+
+/* === Formulario === */
+.form-card {
+  background: #fff;
+  max-width: 450px;
+  margin: 0 auto 40px;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.form-card input[type="text"],
+.form-card input[type="number"] {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  background: #f9fafb;
+  transition: border 0.3s;
+}
+
+.form-card input:focus {
+  outline: none;
+  border-color: #4f46e5;
+  background: #fff;
+}
+
+/* === File input personalizado === */
+.file-input {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 10px 12px;
+  margin-bottom: 15px;
+  cursor: pointer;
+}
+
+.file-label {
+  background: #4f46e5;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.file-label:hover {
+  background: #4338ca;
+}
+
+.file-input input[type="file"] {
+  display: none;
+}
+
+#file-name {
+  font-size: 0.85rem;
+  color: #6b7280;
+  margin-left: 10px;
+}
+
+/* === Botón guardar === */
+.btn-guardar {
+  width: 100%;
+  padding: 12px;
+  background: #4f46e5;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.btn-guardar:hover {
+  background: #4338ca;
+}
+
+/* === Tabla === */
+.tabla-productos {
+  width: 80%;
+  margin: 30px auto;  
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+}
+
+.tabla-productos th {
+  background: #4f46e5;
+  color: white;
+  text-align: left;
+  padding: 12px;
+  font-weight: 500;
+}
+
+.tabla-productos td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.tabla-productos tr:hover {
+  background: #f9fafb;
+}
+
+action-buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
+

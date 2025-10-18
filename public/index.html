@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Iniciar Sesión</title>
+  <link rel="stylesheet" href="stylelogin.css">
+</head>
+<body>
+  <div class="login-container">
+    <div class="card">
+      <h2>Iniciar Sesión</h2>
+      <form id="loginForm">
+        <input type="email" id="email" placeholder="Correo electrónico" required>
+        <input type="password" id="password" placeholder="Contraseña" required>
+        <button type="submit">Ingresar</button>
+      </form>
+      <p><a href="#" id="recoverLink">¿Olvidaste tu contraseña?</a></p>
+    </div>
+
+    <!-- Modal Recuperar Contraseña -->
+    <div id="recoverModal" class="modal oculto">
+      <div class="modal-content">
+        <h3>Recuperar contraseña</h3>
+        <p>Ingresa tu correo electrónico y te enviaremos un enlace para restablecer tu contraseña.</p>
+        <input type="email" id="recoverEmail" placeholder="Tu correo electrónico" required />
+        <div class="buttons">
+          <button id="sendRecover">Enviar enlace</button>
+          <button id="closeModal" class="secondary">Cancelar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/login.js"></script>
+</body>
+</html>

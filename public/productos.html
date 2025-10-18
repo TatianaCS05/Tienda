@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Gestión de Productos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sidebar">
+    <h1>📦 Productos</h1>
+    <button id="btnPDF" class="menu-btn">🧾 Generar PDF</button>
+    <a id="descargar" href="#" class="menu-btn" style="display:none;">⬇️ Descargar reporte</a>
+    <button onclick="window.location.href='index.html'" class="menu-btn salir">🚪 Salir</button>
+  </div>
+
+  <main class="main-content">
+    <h2>Gestión de Productos</h2>
+
+    <form id="productoForm" enctype="multipart/form-data" class="form-card">
+      <input type="text" id="nombre" name="nombre" placeholder="Nombre" required>
+      <input type="number" id="precio" name="precio" placeholder="Precio" required>
+      <input type="text" id="descripcion" name="descripcion" placeholder="Descripción" required>
+
+      <div class="file-input">
+        <label for="foto" class="file-label">📁 Seleccionar imagen</label>
+        <input type="file" id="foto" name="foto" accept="image/*">
+        <span id="file-name">Ningún archivo seleccionado</span>
+      </div>
+
+      <input type="number" id="stock" name="stock" placeholder="Stock" required>
+      <button type="submit" class="btn-guardar">💾 Guardar producto</button>
+    </form>
+
+    <table id="tabla" class="tabla-productos">
+      <thead>
+        <tr>
+          <th>Foto</th>
+          <th>Nombre</th>
+          <th>Precio</th>
+          <th>Stock</th>
+          <th>Descripción</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr>
+    <td>
+      <div class="action-buttons">
+        <button class="btn-editar" title="Editar">✏️</button>
+        <button class="btn-eliminar" title="Eliminar">🗑️</button>
+      </div>
+    </td>
+  </tr>
+      </tbody>
+    </table>
+  </main>
+
+  <script src="js/productos.js"></script>
+  <script src="js/reporte.js"></script>
+</body>
+</html>
